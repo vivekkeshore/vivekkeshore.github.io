@@ -588,7 +588,7 @@ export const awards: { highlights: Award[]; recurring: Award[] } = {
 export const stats = [
     { value: 14, label: "Years with Python" },
     { value: talks.length, label: "Talks & workshops in 2 years" },
-    { value: 750, label: "Interviews conducted in 2 years" },
+    { value: 900, label: "Interviews conducted in 2 years" },
     {
         value: [...awards.highlights, ...awards.recurring].reduce((n, a) => n + a.dates.length, 0),
         label: "Awards & recognitions",
